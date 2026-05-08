@@ -1,0 +1,41 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+
+# IDE and editor state
+/.vs/
+/.vscode/
+/.idea/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity crash and memory captures
+sysinfo.txt
+*.stackdump
+*.tmp
+*.log
+
+# Asset store tools
+/Assets/AssetStoreTools*

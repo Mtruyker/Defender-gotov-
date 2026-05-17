@@ -100,6 +100,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 8
+  damage: 1
+  damagePerUpgrade: 1
 --- !u!61 &5195208863979371570
 BoxCollider2D:
   m_ObjectHideFlags: 0
